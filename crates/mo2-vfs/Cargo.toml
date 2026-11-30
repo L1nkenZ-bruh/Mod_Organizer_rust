@@ -1,0 +1,13 @@
+[package]
+name = "mo2-vfs"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "USVFS bridge and process launcher for mo2-rust"
+
+[dependencies]
+anyhow.workspace = true
+mo2-core = { path = "../mo2-core" }
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.59", features = ["Win32_Foundation", "Win32_System_Threading", "Win32_Security", "Win32_System_LibraryLoader"] }

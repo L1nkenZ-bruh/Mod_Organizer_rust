@@ -1,0 +1,13 @@
+/target/
+**/*.rs.bk
+/measurements/*.csv
+
+# Local MO2 profile fixtures can expose installed mods and user settings.
+/fixtures/*
+!/fixtures/README.md
+
+# Local editor and operating-system files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

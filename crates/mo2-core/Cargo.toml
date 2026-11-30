@@ -1,0 +1,11 @@
+[package]
+name = "mo2-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Domain model for a Mod Organizer 2 instance: profiles, priorities, plugin order"
+
+[dependencies]
+mo2-formats = { path = "../mo2-formats" }
+serde.workspace = true
+thiserror.workspace = true

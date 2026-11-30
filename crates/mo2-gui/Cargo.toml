@@ -1,0 +1,18 @@
+[package]
+name = "mo2-gui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Minimal read-only viewer for a Mod Organizer 2 profile"
+
+[[bin]]
+name = "mo2-gui"
+path = "src/main.rs"
+
+[dependencies]
+mo2-core = { path = "../mo2-core" }
+anyhow.workspace = true
+eframe = "0.37"
+mo2-vfs = { path = "../mo2-vfs" }
+serde = { workspace = true, features = ["derive"] }
+serde_json.workspace = true
